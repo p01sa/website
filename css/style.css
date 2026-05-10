@@ -1,0 +1,113 @@
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@100..900&family=El+Messiri:wght@400..700&display=swap');
+body{
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0;
+    padding: 0;
+    font-family: "El Messiri", sans-serif;
+}
+section{
+    width: 100%;
+}
+#header{
+    background: #353637;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid rgb(28, 160, 236);
+    padding: 0px 50px;
+}
+#branding h1{
+    font-size: 28px;
+}
+nav > ul{
+    margin-top: 0px;
+    list-style-type: none;
+}
+#header a {
+    color: white;
+    text-decoration: none;
+}
+nav > ul > li{
+    float: right;
+    margin-left: 15px;
+}
+#header .highlight ,#header .current a{
+    color: rgb(28, 167, 236);
+}
+#showcase{
+    min-height: 400px;
+    background: url('../img/image.jpg') no-repeat center;
+    background-size: cover;
+    color: white;
+    text-align: center;
+}
+#showcase h1{
+    margin-top: 100px;
+    font-size: 55px;
+    margin-bottom: 10px;
+}
+#showcase p{
+    font-size: 20px;
+}
+#newsletter{
+    background: #353637;
+    color: rgb(255, 255, 255);
+    padding: 15px 40px;
+    display: flex ;
+    flex-wrap: row wrap;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.newsletterform{
+    display: flex;
+    flex-flow: row wrap;
+}
+#newsletter input[type="email"]{
+    padding: 4px;
+    height: 25px;
+    width: 250px;
+    flex-grow: 5
+}
+.button{
+    height: 38px;
+    background: white;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: #353637;
+    flex-grow: 5;
+}
+#boxes{
+    margin-top: 20px;
+    padding: 60px 120px;
+    display: flex;
+    flex-flow: row wrap;
+}
+#boxes .box{
+    text-align: center;
+    margin-left: 30px;
+}
+footer{
+    width: 100%;
+    padding: 20px;
+    margin-top: 20px;
+    background: rgb(28, 167, 236);
+    color: white;
+    text-align: center;
+
+}
+@media (max-width: 735px){
+    #header{
+        justify-content: center;
+        text-align: center;
+        
+    }
+}
+@media (max-width:559px){
+    #newsletter{
+        justify-content: center;
+        text-align: center;
+    }
+}

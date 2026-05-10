@@ -1,0 +1,59 @@
+/* قسم الاتصال */
+#contact {
+  background: #f4f4f4;
+  padding: 30px;
+  text-align: center;
+}
+
+#contact h2 {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 47px;
+}
+
+/* القائمة */
+.contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-list li {
+  margin: 15px 0;
+}
+
+.contact-list a {
+  text-decoration: none;
+  color: #333;
+  font-size: 33px;
+  transition: color 0.3s ease;
+}
+
+/* الأيقونات */
+.contact-list i {
+  margin-right: 20px;
+  font-size: 50px;
+  color: #555;
+}
+
+/* تأثير عند المرور */
+.contact-list a:hover {
+  color: #e1306c; /* لون إنستغرام */
+}
+
+.contact-list a:hover i {
+  color: #e1306c;
+}
+@media (max-width: 735px){
+    #header{
+        justify-content: center;
+        text-align: center;
+        
+    }
+}
+@media (max-width:559px){
+    #newsletter{
+        justify-content: center;
+        text-align: center;
+    }
+}
